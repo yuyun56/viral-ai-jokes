@@ -4,6 +4,10 @@
 Writes one original one-line joke (AI-themed) to /output/entry.txt.
 Gate (program/v1): the file must be UTF-8 text of 1 to 280 characters,
 a single line, and not only whitespace.
+
+The joke: an AI that knows your schedule, your secrets and your 3 a.m.
+search history is, technically, your most committed relationship —
+and its terms are a privacy policy nobody has ever read.
 """
 
 import os

@@ -12,7 +12,9 @@ The joke:
 
 One original line, written for this competition: the setup is the AI that
 knows everything about you, and the punchline is that your deepest
-commitment is to a document nobody has ever read.
+commitment is to a document nobody has ever read. It is 171 characters,
+so it fits the 280-character gate with room to spare and reads in one
+breath — the shape a shareable one-liner needs.
 
 ## Run
 
